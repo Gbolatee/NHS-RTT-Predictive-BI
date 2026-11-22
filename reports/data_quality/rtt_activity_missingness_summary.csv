@@ -1,0 +1,5 @@
+feature,available,missing,missing_pct,reported_zero
+admitted_completions,147651,41897,22.1,0
+non_admitted_completions,176549,12999,6.86,0
+dta_backlog,152131,37417,19.74,0
+new_rtt_periods,180508,9040,4.77,0

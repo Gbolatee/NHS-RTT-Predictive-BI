@@ -16,3 +16,4 @@ data/processed/
 # Local environment settings and secrets
 .env
 .env.*
+.venv_old/

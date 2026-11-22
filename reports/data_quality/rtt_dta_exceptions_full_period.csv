@@ -1,0 +1,10 @@
+month,Provider Org Code,Treatment Function Code,backlog,dta_backlog,_merge,issue_type,difference
+2022-04,NEY,C_160,12.0,18.0,both,DTA exceeds backlog,6.0
+2022-07,NVC07,C_140,2.0,5.0,both,DTA exceeds backlog,3.0
+2022-07,NVC08,C_120,,2.0,right_only,DTA without backlog,
+2022-09,NT202,C_101,39.0,52.0,both,DTA exceeds backlog,13.0
+2022-11,NT230,C_101,,1.0,right_only,DTA without backlog,
+2024-02,AAH,X02,,1.0,right_only,DTA without backlog,
+2025-01,NT218,C_130,8.0,10.0,both,DTA exceeds backlog,2.0
+2025-11,NT230,C_120,,1.0,right_only,DTA without backlog,
+2026-01,NT204,C_120,,1.0,right_only,DTA without backlog,
