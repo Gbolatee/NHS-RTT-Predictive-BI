@@ -1,0 +1,2 @@
+Test observations,Providers,Deterioration events,Waiting RF AP,Context RF AP,AP difference,95% CI lower,95% CI upper,Valid bootstrap draws,Non-positive draws
+24745,543,2024,0.36093801120311375,0.3998667354968521,0.03892872429373834,0.02547506379046425,0.053304532034067736,1000,0

@@ -1,0 +1,9 @@
+Population,Budget,Additional TP (context),Fewer FP (context)
+Full test,1%,6,6
+Full test,2%,17,17
+Full test,5%,26,26
+Full test,10%,70,70
+SPC-eligible,1%,13,13
+SPC-eligible,2%,13,13
+SPC-eligible,5%,23,23
+SPC-eligible,10%,66,66

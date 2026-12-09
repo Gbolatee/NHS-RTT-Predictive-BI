@@ -1,0 +1,71 @@
+{
+  "research_question_primary": "Does context-aware multivariate RTT analysis improve next-month deterioration prediction compared with waiting-time-only monitoring?",
+  "primary_outcome": "Next-month decline in within-18-week percentage of at least 5 percentage points",
+  "primary_metric": "average_precision",
+  "secondary_metric": "roc_auc",
+  "waiting_features": [
+    "pct_within18",
+    "pct_within18_lag1",
+    "pct_within18_lag2",
+    "pct_within18_change_1m",
+    "pct_within18_roll3",
+    "pct_within18_trend_3m",
+    "near_breach_12_17_pct"
+  ],
+  "context_features": [
+    "pct_within18",
+    "pct_within18_lag1",
+    "pct_within18_lag2",
+    "pct_within18_change_1m",
+    "pct_within18_roll3",
+    "pct_within18_trend_3m",
+    "backlog",
+    "backlog_lag1",
+    "backlog_lag2",
+    "backlog_log_change_1m",
+    "log1p_admitted_per_100_backlog",
+    "log1p_non_admitted_per_100_backlog",
+    "log1p_completions_per_100_backlog",
+    "log1p_new_rtt_per_100_backlog",
+    "log1p_dta_pct_backlog",
+    "log1p_admitted_per_100_backlog_lag1",
+    "log1p_non_admitted_per_100_backlog_lag1",
+    "log1p_completions_per_100_backlog_lag1",
+    "log1p_new_rtt_per_100_backlog_lag1",
+    "log1p_dta_pct_backlog_lag1",
+    "near_breach_12_17_pct",
+    "target_month_sin",
+    "target_month_cos"
+  ],
+  "imputer": {
+    "strategy": "median",
+    "add_indicator": false
+  },
+  "random_forest_hyperparameters": {
+    "n_estimators": 40,
+    "max_depth": 10,
+    "min_samples_leaf": 50,
+    "max_samples": 0.65,
+    "class_weight": "balanced",
+    "random_state": 42,
+    "n_jobs": 2
+  },
+  "development_target_month_end": "2025-12",
+  "independent_test_target_month_start": "2026-01",
+  "independent_test_target_month_end": "2026-07",
+  "final_fit": "Refit both fixed specifications on all pre-2026 labelled development records",
+  "alert_budgets_percent": [
+    1,
+    2,
+    5,
+    10
+  ],
+  "spc_comparator": "12-month historical XmR-style lower-control-limit signal, assessed on common eligible observations",
+  "spc_comparisons": [
+    "Natural SPC signals versus fixed-budget RF alerts",
+    "Equal monthly alert-count comparison",
+    "Reporting-month signal-order comparison"
+  ],
+  "uncertainty_method": "1000 paired provider-cluster bootstrap resamples",
+  "selection_disclosure": "Model configuration was selected using pre-2026 development-validation analyses."
+}

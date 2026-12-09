@@ -1,0 +1,8 @@
+Measure,Events
+"SPC absent at t, present at t+1",424
+"Context RF at t; SPC absent t, present t+1",260
+"Waiting RF at t; SPC absent t, present t+1",234
+Context RF at t; no SPC at t,822
+Waiting RF at t; no SPC at t,743
+Context RF only (genuine events),193
+Waiting RF only (genuine events),119
